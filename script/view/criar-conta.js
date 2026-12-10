@@ -1,122 +1,50 @@
 const msg = document.getElementById('mensagem');
 
-// Funções para validar todos os campos
-function validarNome() {
-    const nome = document.getElementById('nome').value;
+// Máscaras de input
+document.getElementById('telefone').addEventListener('input', function(e) {
+    let valor = e.target.value.replace(/\D/g, '');
+    valor = valor.replace(/^(\d{2})(\d)/g, '($1) $2');
+    valor = valor.replace(/(\d)(\d{4})$/, '$1-$2');
+    e.target.value = valor;
+})
 
-    if (nome === '') {
-        msg.textContent = 'Por favor, preencha todos os campos.';
-        msg.style.color = 'red';
-    }
-}
+document.getElementById('cpf').addEventListener('input', function(e) {
+    let valor = e.target.value.replace(/\D/g, '');
+    valor = valor.replace(/(\d{3})(\d)/, '$1.$2');
+    valor = valor.replace(/(\d{3})(\d)/, '$1.$2');
+    valor = valor.replace(/(\d{3})(\d{1,2})$/, '$1-$2');
+    e.target.value = valor;
+}) 
 
-function validarTelefone() {
-    const tel = document.getElementById('telefone').value;
+document.getElementById('cep').addEventListener('input', function (e) {
+    let valor = e.target.value.replace(/\D/g, '');
+    valor = valor.replace(/^(\d{5})(\d)/, '$1-$2');
+    e.target.value = valor;
+});
 
-    if (tel === '') {
-        msg.textContent = 'Por favor, preencha todos os campos.';
-        msg.style.color = 'red';
-    }
-}
 
-function validarCPF() {
-    const cpf = document.getElementById('cpf').value;
-
-    if (cpf === '') {
-        msg.textContent = 'Por favor, preencha todos os campos.';
-        msg.style.color = 'red';
-    }
-}
-
-function validarEmail() {
-    const email = document.getElementById('email').value;
-
-    if (email === '') {
-        msg.textContent = 'Por favor, preencha todos os campos.';
-        msg.style.color = 'red';
-    }
-}
-
-function validarCEP() {
-    const cep = document.getElementById('cep').value;
-
-    if (cep === '') {
-        msg.textContent = 'Por favor, preencha todos os campos.';
-        msg.style.color = 'red'; 
-    }
-}
-
-function validarEndereco() {
-    const endereco = document.getElementById('rua').value;
-
-    if (endereco === '') {
-        msg.textContent = 'Por favor, preencha todos os campos.';
-        msg.style.color = 'red';
-    }
-}
-
-function validarNumero() {
-    const numeroCasa = document.getElementById('numero').value;
-
-    if (numeroCasa === '') {
-        msg.textContent = 'Por favor, preencha todos os campos.';
-        msg.style.color = 'red';
-    }
-}
-
-function validarComplemento() {
-    const complemento = document.getElementById('comple').value;
-
-    if (complemento === '') {
-        msg.textContent = 'Por favor, preencha todos os campos.';
-        msg.style.color = 'red';
-    }
-}
-
-function validarBairro() {
-    const bairro = document.getElementById('bairro').value;
-
-    if (bairro === '') {
-        msg.textContent = 'Por favor, preencha todos os campos.';
-        msg.style.color = 'red';
-    }
-}
-
-function validarCidade() {
-    const cidade = document.getElementById('cidade').value;
-
-    if (cidade === '') {
-        msg.textContent = 'Por favor, preencha todos os campos.';
-        msg.style.color = 'red';
-    }
-}
-
-function validarEstado() {
-    const estado = document.getElementById('estado').value;
-
-    if (estado === '') {
-        msg.textContent = 'Por favor, preencha todos os campos.';
-        msg.style.color = 'red';
-
-    } else {
-        window.location.href = 'criar-conta-pet.html'
-    }
-}
 
 function dadosUsuario(event) {
+    
     event.preventDefault(); //impede o recarregamento da página
 
-    validarNome();
-    validarTelefone();
-    validarCPF();
-    validarEmail();
-    validarCEP();
-    validarEndereco();
-    validarNumero();
-    validarComplemento();
-    validarBairro();
-    validarCidade();
-    validarEstado();
+    const nome = document.getElementById('nome').value.trim();
+    const tel = document.getElementById('telefone').value.trim();
+    const cpf = document.getElementById('cpf').value.trim();
+    const email = document.getElementById('email').value.trim();
+    const cep = document.getElementById('cep').value.trim();
+    const endereco = document.getElementById('rua').value.trim();
+    const numeroCasa = document.getElementById('numero').value.trim();
+    const bairro = document.getElementById('bairro').value.trim();
+    const cidade = document.getElementById('cidade').value.trim();
+    const estado = document.getElementById('estado').value.trim();
 
+
+    if(!nome || !tel || !cpf || !email || !cep || !endereco || !numeroCasa || !bairro || !cidade || !estado) {
+        msg.textContent = 'Preencha todos os campos obrigatórios, por favor';
+        msg.style.color = 'red'
+    } else {
+        window.location.href = 'criar-conta-pet.html';
+    }
 
 }
