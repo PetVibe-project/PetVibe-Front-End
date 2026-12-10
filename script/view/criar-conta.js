@@ -97,12 +97,14 @@ function validarEstado() {
     if (estado === '') {
         msg.textContent = 'Por favor, preencha todos os campos.';
         msg.style.color = 'red';
+
+    } else {
+        window.location.href = 'criar-conta-pet.html'
     }
 }
 
 function dadosUsuario(event) {
     event.preventDefault(); //impede o recarregamento da página
-
 
     validarNome();
     validarTelefone();
@@ -115,4 +117,6 @@ function dadosUsuario(event) {
     validarBairro();
     validarCidade();
     validarEstado();
+
+
 }
