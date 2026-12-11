@@ -1,0 +1,168 @@
+@import url('https://googleapis.com');
+
+*, ::after, ::before {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+}
+
+/* Ativa a rolagem suave em toda a página */
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    overflow-y: auto;
+    min-height: 100vh;
+}
+
+/*============================= MENU =============================*/
+.navbar {
+    display: flex; 
+    justify-content: center; 
+    align-items: center; 
+    padding: 10px 50px; 
+    background-color: #ECE1CA; 
+    border-bottom: 2px solid #ECE1CA; 
+    min-height: 90px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    width: 80px;
+    height: 80px;
+    position: absolute;
+    left: 50px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+/*============================= PASSOS =============================*/
+
+.indicador-etapas {
+    padding: 50px 100px;
+}
+
+.etapas {
+    display: flex;
+    flex-direction: row;
+
+    margin-left: 3%;
+    padding: 0 20px;
+
+    gap: 20px;
+    list-style: none;
+}
+
+.label-passo {
+    color: #5F5A52;
+}
+
+.label-passo-3 {
+    color: black;
+    font-weight: bold;
+}
+
+.linha {
+    margin-top: 10px;
+
+    width: 50px;
+    height: 3px;
+
+    background-color: #964614;
+    border-radius: 4px;
+}
+
+.span-circulo {
+    background-color: #964614;
+    color: white;
+
+    font-weight: bold;
+
+    border-radius: 50%;
+    padding: 8px 12px;
+}
+
+.span-circulo-3 {
+    background-color: #FA6E00;
+    color: white;
+
+    font-weight: bold;
+
+    border-radius: 50%;
+    padding: 8px 14px;
+}
+
+/*============================= TITULO =============================*/
+
+.titulo {
+    max-width: 1100px; /* Limita a largura máxima em telas grandes */
+    margin-left: 8%;   /* Cria o recuo à esquerda visto na imagem */
+    margin-right: auto;
+    padding: 0 20px;   /* Evita que encoste na borda em telas menores */
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+
+    margin-bottom: 30px;
+}
+
+.titulo-pagamento {
+    font-weight: bold;
+    color: black;
+    font-size: 32px;
+}
+
+.paragrafo-pagamento {
+    color: #5F5A52;
+}
+
+/*============================= FORMA DE PAGAMENTO =============================*/
+
+.forma-pagamento {
+    max-width: 1100px; /* Limita a largura máxima em telas grandes */
+    margin-left: 8%;   /* Cria o recuo à esquerda visto na imagem */
+    margin-right: auto;
+    padding: 0 20px;   /* Evita que encoste na borda em telas menores */
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.forma-pagamento h2 {
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+.opcoes-pagamento {
+    display: flex;
+    flex-direction: column;
+}
+
+.pagar {
+    border: 1px solid #E3D9C3;
+    border-radius: 14px;
+
+    padding: 14px 14px;
+}
+
+.pagar span {
+    background-color: #ECE1CA;
+    color: #964614;
+    border-radius: 8px;
+    
+    font-weight: bold;
+    font-size: 11px;
+    
+
+    padding: 6px 6px;
+}
+
+.pagar span {
+    margin-left: 6px;
+    margin-right: 6px;
+}
+

@@ -46,5 +46,4 @@ function dadosUsuario(event) {
     } else {
         window.location.href = 'criar-conta-pet.html';
     }
-
 }

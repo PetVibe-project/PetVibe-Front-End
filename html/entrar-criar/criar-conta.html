@@ -57,10 +57,17 @@
         <section class="dados-endereco">
             <h2 class="titulo-de">2. Endereço</h2>
             <form class="bg-bege">
+
                 <div class="campo">
                     <label for="cep">CEP *</label>
-                    <input type="text" id="cep" name="cep" placeholder="00000-000" maxlength="9" inputmode="numeric" autocomplete="postal-code" required >
-                    <button type="button" class="btn-cep" id="btn-cep">Buscar</button>
+                    
+                    <div class="input-cep-wrapper">
+                        <input type="text" id="cep" name="cep" placeholder="00000-000" maxlength="9" inputmode="numeric" autocomplete="postal-code" required >
+                        
+                        <button type="button" class="btn-cep" id="btn-cep" onclick="buscarCep()">Buscar</button>
+                    </div>
+                    
+                    <p id="mensagem-cep"></p>
                 </div>
 
                 <div class="campo">
@@ -210,6 +217,7 @@
         
     </footer>
 
-    <script src="../../script/view/criar-conta.js"></script>
+    <script src="../../script/view/criar-contaView.js"></script>
+    <script src="../../script/api/cepAPI.js"></script>
 </body>
 </html>

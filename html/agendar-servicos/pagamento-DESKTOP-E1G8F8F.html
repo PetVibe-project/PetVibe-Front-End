@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="../../assets/favicon/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="../../style/agendar-servicos/pagamento.css">
+    <title>PetVibe - Pagamento</title>
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <img class="logo" src="../../assets/img/logo-petvibe.png" alt="Logo do Site" title="Logo PetVibe">
+        </nav>
+    </header>
+
+    <main>
+        <section class="indicador-etapas">
+            <ol class="etapas">
+                <li class="passo-concluido">
+                    <span class="span-circulo">✓</span>
+                    <span class="label-passo">Serviço</span>
+                </li>
+
+                <div class="linha"></div>
+
+                <li class="passo-concluido">
+                    <span class="span-circulo">✓</span>
+                    <span class="label-passo">Data e horário</span>
+                </li>
+
+                <div class="linha"></div>
+
+                <li class="passo-andamento">
+                    <span class="span-circulo-3">3</span>
+                    <span class="label-passo-3">Pagamento</span>
+                </li>
+            </ol>
+        </section>
+
+        <section class="titulo">
+            <h1 class="titulo-pagamento">Pagamento</h1>
+            <p class="paragrafo-pagamento">Escolha como prefere pagar. O agendamento é confirmado assim que o pagamento for concluído.</p>
+        </section>
+
+        <section class="forma-pagamento">
+            <h2>Forma de pagamento</h2>
+
+            <div class="opcoes-pagamento">
+
+                <label class="pagar" for="pix">
+                    <input type="radio" name="pagamento" id="pix">
+                    <span>PIX</span>
+                    Pix
+                    <p>Aprovação imediata</p>
+            
+                </label>
+
+                <label class="pagar" for="cartao-credito">
+                    <input type="radio" name="pagamento" id="cartao-credito">
+                    <span>CARTÃO</span>
+                    Cartão de crédito
+                    <p>Visa, Mastercard e Elo</p>
+                </label>
+
+                <label class="pagar" for="cartao-debito">
+                    <input type="radio" name="pagamento" id="cartao-debito">
+                    <span>LOJA</span>
+                    Pagar na loja
+                    <p>Dinheiro, débito, crédito ou Pix na PetVibe</p>
+                </label>
+            </div>
+        </section>
+
+    </main>
+</body>
+</html>

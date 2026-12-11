@@ -174,6 +174,63 @@ main {
   margin-bottom: 14px;
 }
 
+/* Mantém o padrão exato dos outros campos do seu formulário */
+.input-cep-wrapper {
+  display: flex;
+  align-items: center;
+  background-color: #ffffff;
+  border: 1px solid #1a1a1a; 
+  border-radius: 9px;        
+  padding: 10px 10px;
+  box-sizing: border-box;
+  margin-bottom: 14px;
+}
+
+.input-cep-wrapper:focus-within {
+  outline: 2px solid rgba(0, 0, 0, 0.15);
+}
+
+/* Zera qualquer estilo global que seu projeto aplique aos inputs normais */
+.input-cep-wrapper input#cep {
+  flex: 1;
+  border: none !important;
+  outline: none !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  height: 100%;
+  font-size: 14px;
+  color: #1a1a1a;
+}
+
+.input-cep-wrapper input#cep::placeholder {
+  color: #888888;
+}
+
+/* Botão Buscar discreto e alinhado à direita */
+.btn-cep {
+  background: transparent;
+  border: none;
+  font-size: 14px;
+  font-weight: 700;
+  color: #1a1a1a;
+  cursor: pointer;
+  padding: 0 0 0 12px;
+  height: 100%;
+  display: flex;
+  align-items: center;
+}
+
+.btn-cep:hover {
+  opacity: 0.7;
+}
+
+#mensagem-cep {
+  margin: 4px 0 0 0;
+  font-size: 12px;
+}
+
 
 /* ====================== SENHA ======================*/
 
